@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="{% url 'my_about' %}"></a>
+    <a href="{% url 'my_contact' %}"></a>
+    <a href="{% url 'index' %}"></a>
+    <h1>This is my homepage</h1>
+    <img src="{% static 'images/cars.jpg'  %}" alt="" width="350" height="350">
+    <img src="{% static 'images/carscity.jpg' %}" alt="" width="350" height="350">
+    <img src="{% static 'images/mcqueen.jpg' %}" alt="" width="350" height="350">
+    
+</body>
+</html>
